@@ -10,3 +10,4 @@ repository.workspace = true
 lz4-block = { path = "../lz4-block" }
 sha2 = "0.10"
 cjson = { path = "../cjson" }
+flate2 = "1"

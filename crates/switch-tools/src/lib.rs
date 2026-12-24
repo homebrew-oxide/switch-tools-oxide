@@ -14,6 +14,7 @@ pub mod nacp;
 pub mod npdm;
 pub mod nro;
 pub mod nso;
+pub mod nxlink;
 pub mod pfs0;
 pub mod romfs;
 
