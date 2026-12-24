@@ -1,0 +1,8 @@
+switch-tools-oxide is a Rust rewrite of switch-tools.
+
+Upstream: https://github.com/switchbrew/switch-tools
+Version: 1.13.1
+Based on commit: 22756068dd0ed6ff9734c59cb4f99ebd3f62555b
+
+This is an altered version and not the original software. The upstream
+license and copyright notices apply and are kept in LICENSE.
