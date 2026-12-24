@@ -105,7 +105,7 @@ fn hash_table_length(entries: usize) -> usize {
         let mut count = entries;
         while [2, 3, 5, 7, 11, 13, 17]
             .iter()
-            .any(|prime| count % prime == 0)
+            .any(|prime| count.is_multiple_of(*prime))
         {
             count += 1;
         }
