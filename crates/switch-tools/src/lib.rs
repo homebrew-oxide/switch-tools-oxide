@@ -6,6 +6,7 @@
 #![forbid(unsafe_code)]
 
 pub mod cli;
+pub mod descriptor;
 pub mod elf;
 pub mod nacp;
 pub mod nro;

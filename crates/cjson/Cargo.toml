@@ -1,0 +1,7 @@
+[package]
+name = "cjson"
+description = "A JSON parser that accepts and reads what cJSON does"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+repository.workspace = true
