@@ -6,3 +6,7 @@ Based on commit: 22756068dd0ed6ff9734c59cb4f99ebd3f62555b
 
 This is an altered version and not the original software. The upstream
 license and copyright notices apply and are kept in LICENSE.
+
+crates/cjson reimplements the parser of cJSON and is under the MIT license
+(crates/cjson/LICENSE). crates/lz4-block ports the block compressor of liblz4
+1.9.3 and is under the BSD 2-Clause license (crates/lz4-block/LICENSE).
