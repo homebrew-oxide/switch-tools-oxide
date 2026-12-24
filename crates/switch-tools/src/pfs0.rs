@@ -35,8 +35,15 @@ pub fn with_slash(directory: &OsStr) -> OsString {
 ///
 /// The files keep the order in which the file system lists them. Skipped directories are
 /// reported to `log`.
-pub fn build(directory: &OsStr, out: &mut impl Write, log: &mut impl Write) -> Result<()> {
+pub fn build<W: Write>(
+    directory: &OsStr,
+    create: impl FnOnce() -> Result<W>,
+    log: &mut impl Write,
+) -> Result<()> {
+    // The output is created after the directory is opened and before it is listed: a missing
+    // directory leaves no file, and an output inside of the directory shows up as empty.
     let listing = fs::read_dir(directory).map_err(|_| Error::new("Failed to open dirpath."))?;
+    let mut out = create()?;
     let mut entries = Vec::new();
     let mut names = Vec::new();
     for item in listing {
@@ -93,7 +100,7 @@ pub fn build(directory: &OsStr, out: &mut impl Write, log: &mut impl Write) -> R
     for entry in &entries {
         let input = File::open(&entry.path)
             .map_err(|_| Error::new("Failed to open filepath for filedata."))?;
-        if io::copy(&mut input.take(entry.size), out)? != entry.size {
+        if io::copy(&mut input.take(entry.size), &mut out)? != entry.size {
             return Err(Error::new(format!(
                 "Failed to read {}",
                 entry.path.display()
