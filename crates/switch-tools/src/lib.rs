@@ -7,6 +7,7 @@
 
 pub mod cli;
 pub mod nacp;
+pub mod pfs0;
 pub mod romfs;
 
 use std::fmt;
