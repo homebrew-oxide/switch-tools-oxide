@@ -21,11 +21,11 @@ switch-tools-oxide holds the build tools for Nintendo Switch homebrew, a Rust re
 
 ## Install
 
-You need [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the nightly toolchain that the project names.
+You need [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the toolchain that the project names.
 
 ```sh
-# Install all programs into ~/.cargo/bin
-cargo install --locked --path crates/switch-tools
+# all programs, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/switch-tools-oxide switch-tools
 ```
 
 If devkitPro is installed, put `~/.cargo/bin` before `$DEVKITPRO/tools/bin` in `PATH`.
