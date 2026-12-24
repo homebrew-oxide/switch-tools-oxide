@@ -1,0 +1,9 @@
+[package]
+name = "switch-tools"
+description = "Build tools for Nintendo Switch homebrew: NRO, NSO, KIP, NPDM, NACP, PFS0, RomFS and nxlink"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
