@@ -9,6 +9,7 @@ pub mod cli;
 pub mod descriptor;
 pub mod elf;
 pub mod nacp;
+pub mod npdm;
 pub mod nro;
 pub mod nso;
 pub mod pfs0;
