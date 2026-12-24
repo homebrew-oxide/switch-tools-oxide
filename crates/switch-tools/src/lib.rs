@@ -6,7 +6,9 @@
 #![forbid(unsafe_code)]
 
 pub mod cli;
+pub mod elf;
 pub mod nacp;
+pub mod nro;
 pub mod pfs0;
 pub mod romfs;
 
